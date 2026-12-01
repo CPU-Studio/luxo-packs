@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-25T07:06:38Z",
+ "generated": "2026-12-01T06:52:00Z",
  "packs": [
   {
    "id": "contra-diorama",
@@ -145,6 +145,64 @@
    "source_sha256": "5035a296deca4893fbde2483a20bc979acda773d5403b68b05665af02e60739b",
    "source_size": 7668656,
    "preview": null,
+   "withdrawn": false
+  },
+  {
+   "id": "luxo-10x10-showcase",
+   "version": "0.1.0",
+   "title": "Luxo Demo 10x10: Showcase",
+   "authors": [
+    "kienct",
+    "Claude"
+   ],
+   "license": "CC-BY-SA-4.0",
+   "tier": "sculpted",
+   "base": null,
+   "derived_from": null,
+   "targets": [
+    {
+     "system": "nes",
+     "sha1": [
+      "5698e33b154ae4c82b7ed8fae37dfeb2baf61091"
+     ]
+    }
+   ],
+   "url": "submissions/luxo-10x10-showcase-0.1.0.zip",
+   "sha256": "2f2b42a32a5e08f92cd9501f39f3f369f11e24ecc3d01a15a4ed3b5cceb60434",
+   "size": 886951,
+   "source_url": "submissions/luxo-10x10-showcase-0.1.0-src.zip",
+   "source_sha256": "fe932dcd016343b44c16321be8fb623394f761926c26faeee52e8297c4ae4b8b",
+   "source_size": 1093753,
+   "preview": "previews/luxo-10x10-showcase-0.1.0.png",
+   "withdrawn": false
+  },
+  {
+   "id": "luxo-demo-showcase",
+   "version": "0.1.0",
+   "title": "Luxo Demo Game: Showcase",
+   "authors": [
+    "kienct",
+    "Claude"
+   ],
+   "license": "CC-BY-SA-4.0",
+   "tier": "sculpted",
+   "base": null,
+   "derived_from": null,
+   "targets": [
+    {
+     "system": "gba",
+     "sha1": [
+      "de0a94dcc7103720de3b71ae5b1970c8a2ee24c4"
+     ]
+    }
+   ],
+   "url": "submissions/luxo-demo-showcase-0.1.0.zip",
+   "sha256": "e285a621b3dcc68ad01652a8d0b79bd6ad194461d42f17cfb47135d165f1bba1",
+   "size": 652164,
+   "source_url": "submissions/luxo-demo-showcase-0.1.0-src.zip",
+   "source_sha256": "c5f357f7842cd8c1342d2a9577d94c8e3e94eb69d3bb7279395faa6455a82592",
+   "source_size": 831171,
+   "preview": "previews/luxo-demo-showcase-0.1.0.png",
    "withdrawn": false
   },
   {
